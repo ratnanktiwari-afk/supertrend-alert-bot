@@ -9,9 +9,9 @@
     "in_trade": true,
     "in_trailing_mode": false,
     "trade_type": "SELL",
-    "entry_price": 59404.22,
-    "sl_price": 59660.21,
-    "target_price": 59148.23,
+    "entry_price": 59202.49,
+    "sl_price": 59373.34,
+    "target_price": 59031.64,
     "prev_direction": 1,
     "outcomes": [
       [
@@ -6719,7 +6719,7 @@
         1795882500000
       ]
     ],
-    "last_processed_time": 1795898700000
+    "last_processed_time": 1795916700000
   },
   "^NSEI": {
     "symbol": "^NSEI",

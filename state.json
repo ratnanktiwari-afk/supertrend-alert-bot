@@ -1,18 +1,18 @@
 {
   "B-BTC_USDT": {
     "symbol": "B-BTC_USDT",
-    "pending_type": null,
-    "pending_breakout_level": null,
-    "pending_sl": null,
-    "breakout_done": false,
-    "pending_entry_next_bar": false,
+    "pending_type": "SELL",
+    "pending_breakout_level": 60211.61,
+    "pending_sl": 60383.68,
+    "breakout_done": true,
+    "pending_entry_next_bar": true,
     "in_trade": false,
     "in_trailing_mode": false,
     "trade_type": null,
     "entry_price": null,
     "sl_price": null,
     "target_price": null,
-    "prev_direction": -1,
+    "prev_direction": 1,
     "outcomes": [
       [
         "SL",
@@ -6805,24 +6805,76 @@
       [
         "TARGET",
         1796116500000
+      ],
+      [
+        "TARGET",
+        1796133600000
+      ],
+      [
+        "TARGET",
+        1796135400000
+      ],
+      [
+        "TARGET",
+        1796139000000
+      ],
+      [
+        "TARGET",
+        1796139900000
+      ],
+      [
+        "TARGET",
+        1796148000000
+      ],
+      [
+        "TARGET",
+        1796149800000
+      ],
+      [
+        "TARGET",
+        1796157900000
+      ],
+      [
+        "TARGET",
+        1796160600000
+      ],
+      [
+        "SL",
+        1796182200000
+      ],
+      [
+        "TARGET",
+        1796194800000
+      ],
+      [
+        "TARGET",
+        1796196600000
+      ],
+      [
+        "TARGET",
+        1796198400000
+      ],
+      [
+        "TARGET",
+        1796200200000
       ]
     ],
-    "last_processed_time": 1796122800000
+    "last_processed_time": 1796201100000
   },
   "^NSEI": {
     "symbol": "^NSEI",
-    "pending_type": "BUY",
-    "pending_breakout_level": 25972.19921875,
-    "pending_sl": 25920.30078125,
-    "breakout_done": true,
-    "pending_entry_next_bar": true,
+    "pending_type": "SELL",
+    "pending_breakout_level": 25585.0,
+    "pending_sl": 25612.0,
+    "breakout_done": false,
+    "pending_entry_next_bar": false,
     "in_trade": false,
     "in_trailing_mode": false,
     "trade_type": null,
     "entry_price": null,
     "sl_price": null,
     "target_price": null,
-    "prev_direction": -1,
+    "prev_direction": 1,
     "outcomes": [
       [
         "SL",
@@ -8371,8 +8423,12 @@
       [
         "TARGET",
         1796103900000
+      ],
+      [
+        "SL",
+        1796194800000
       ]
     ],
-    "last_processed_time": 1796117400000
+    "last_processed_time": 1796201100000
   }
 }

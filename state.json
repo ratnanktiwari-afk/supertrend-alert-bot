@@ -1,17 +1,17 @@
 {
   "B-BTC_USDT": {
     "symbol": "B-BTC_USDT",
-    "pending_type": "SELL",
-    "pending_breakout_level": 60211.61,
-    "pending_sl": 60383.68,
-    "breakout_done": true,
-    "pending_entry_next_bar": true,
-    "in_trade": false,
+    "pending_type": null,
+    "pending_breakout_level": null,
+    "pending_sl": null,
+    "breakout_done": false,
+    "pending_entry_next_bar": false,
+    "in_trade": true,
     "in_trailing_mode": false,
-    "trade_type": null,
-    "entry_price": null,
-    "sl_price": null,
-    "target_price": null,
+    "trade_type": "SELL",
+    "entry_price": 52929.19,
+    "sl_price": 53666.39,
+    "target_price": 52191.990000000005,
     "prev_direction": 1,
     "outcomes": [
       [
@@ -6857,15 +6857,83 @@
       [
         "TARGET",
         1796200200000
+      ],
+      [
+        "TARGET",
+        1796203800000
+      ],
+      [
+        "TARGET",
+        1796205600000
+      ],
+      [
+        "TARGET",
+        1796211900000
+      ],
+      [
+        "TARGET",
+        1796213700000
+      ],
+      [
+        "SL",
+        1796222700000
+      ],
+      [
+        "TARGET",
+        1796225400000
+      ],
+      [
+        "TARGET",
+        1796226300000
+      ],
+      [
+        "TARGET",
+        1796229900000
+      ],
+      [
+        "TARGET",
+        1796230800000
+      ],
+      [
+        "SL",
+        1796252400000
+      ],
+      [
+        "SL",
+        1796256900000
+      ],
+      [
+        "TARGET",
+        1796261400000
+      ],
+      [
+        "TARGET",
+        1796264100000
+      ],
+      [
+        "TARGET",
+        1796271300000
+      ],
+      [
+        "TARGET",
+        1796278500000
+      ],
+      [
+        "TARGET",
+        1796282100000
+      ],
+      [
+        "TARGET",
+        1796285700000
       ]
     ],
-    "last_processed_time": 1796201100000
+    "last_processed_time": 1796296500000
   },
   "^NSEI": {
     "symbol": "^NSEI",
     "pending_type": "SELL",
-    "pending_breakout_level": 25585.0,
-    "pending_sl": 25612.0,
+    "pending_breakout_level": 25564.150390625,
+    "pending_sl": 25606.30078125,
     "breakout_done": false,
     "pending_entry_next_bar": false,
     "in_trade": false,
@@ -8429,6 +8497,6 @@
         1796194800000
       ]
     ],
-    "last_processed_time": 1796201100000
+    "last_processed_time": 1796290200000
   }
 }

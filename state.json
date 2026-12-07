@@ -9,9 +9,9 @@
     "in_trade": true,
     "in_trailing_mode": false,
     "trade_type": "BUY",
-    "entry_price": 48303.12,
-    "sl_price": 47868.42,
-    "target_price": 48737.82000000001,
+    "entry_price": 47930.32,
+    "sl_price": 47644.54,
+    "target_price": 48216.1,
     "prev_direction": -1,
     "outcomes": [
       [
@@ -7077,9 +7077,33 @@
       [
         "TARGET",
         1796621400000
+      ],
+      [
+        "TARGET",
+        1796634900000
+      ],
+      [
+        "TARGET",
+        1796635800000
+      ],
+      [
+        "TARGET",
+        1796639400000
+      ],
+      [
+        "TARGET",
+        1796641200000
+      ],
+      [
+        "TARGET",
+        1796678100000
+      ],
+      [
+        "TARGET",
+        1796679000000
       ]
     ],
-    "last_processed_time": 1796634000000
+    "last_processed_time": 1796683500000
   },
   "^NSEI": {
     "symbol": "^NSEI",
@@ -7089,10 +7113,10 @@
     "breakout_done": false,
     "pending_entry_next_bar": false,
     "in_trade": true,
-    "in_trailing_mode": false,
+    "in_trailing_mode": true,
     "trade_type": "BUY",
     "entry_price": 25763.69921875,
-    "sl_price": 25722.150390625,
+    "sl_price": 25799.400390625,
     "target_price": 25805.248046875,
     "prev_direction": -1,
     "outcomes": [
@@ -8671,8 +8695,12 @@
       [
         "SL",
         1796624100000
+      ],
+      [
+        "TARGET",
+        1796634900000
       ]
     ],
-    "last_processed_time": 1796634000000
+    "last_processed_time": 1796635800000
   }
 }

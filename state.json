@@ -7125,9 +7125,21 @@
       [
         "TARGET",
         1796707800000
+      ],
+      [
+        "SL",
+        1796740200000
+      ],
+      [
+        "TARGET",
+        1796752800000
+      ],
+      [
+        "TARGET",
+        1796757300000
       ]
     ],
-    "last_processed_time": 1796715900000
+    "last_processed_time": 1796760000000
   },
   "^NSEI": {
     "symbol": "^NSEI",
@@ -7136,12 +7148,12 @@
     "pending_sl": null,
     "breakout_done": false,
     "pending_entry_next_bar": false,
-    "in_trade": true,
+    "in_trade": false,
     "in_trailing_mode": false,
-    "trade_type": "SELL",
-    "entry_price": 26033.94921875,
-    "sl_price": 26118.099609375,
-    "target_price": 25949.798828125,
+    "trade_type": null,
+    "entry_price": null,
+    "sl_price": null,
+    "target_price": null,
     "prev_direction": 1,
     "outcomes": [
       [
@@ -8727,8 +8739,16 @@
       [
         "TARGET",
         1796710500000
+      ],
+      [
+        "TARGET",
+        1796719500000
+      ],
+      [
+        "TARGET",
+        1796720400000
       ]
     ],
-    "last_processed_time": 1796715900000
+    "last_processed_time": 1796722200000
   }
 }

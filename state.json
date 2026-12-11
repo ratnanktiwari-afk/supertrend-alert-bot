@@ -1,18 +1,18 @@
 {
   "B-BTC_USDT": {
     "symbol": "B-BTC_USDT",
-    "pending_type": "SELL",
-    "pending_breakout_level": 48460.24,
-    "pending_sl": 48644.24,
-    "breakout_done": true,
-    "pending_entry_next_bar": true,
+    "pending_type": "BUY",
+    "pending_breakout_level": 47155.54,
+    "pending_sl": 46801.33,
+    "breakout_done": false,
+    "pending_entry_next_bar": false,
     "in_trade": false,
     "in_trailing_mode": false,
     "trade_type": null,
     "entry_price": null,
     "sl_price": null,
     "target_price": null,
-    "prev_direction": 1,
+    "prev_direction": -1,
     "outcomes": [
       [
         "SL",
@@ -7169,9 +7169,37 @@
       [
         "TARGET",
         1796868900000
+      ],
+      [
+        "TARGET",
+        1796889600000
+      ],
+      [
+        "TARGET",
+        1796894100000
+      ],
+      [
+        "TARGET",
+        1796900400000
+      ],
+      [
+        "TARGET",
+        1796903100000
+      ],
+      [
+        "SL",
+        1796927400000
+      ],
+      [
+        "SL",
+        1796937300000
+      ],
+      [
+        "SL",
+        1796948100000
       ]
     ],
-    "last_processed_time": 1796887800000
+    "last_processed_time": 1796949000000
   },
   "^NSEI": {
     "symbol": "^NSEI",
@@ -7180,12 +7208,12 @@
     "pending_sl": null,
     "breakout_done": false,
     "pending_entry_next_bar": false,
-    "in_trade": true,
+    "in_trade": false,
     "in_trailing_mode": false,
-    "trade_type": "SELL",
-    "entry_price": 25868.19921875,
-    "sl_price": 25933.150390625,
-    "target_price": 25803.248046875,
+    "trade_type": null,
+    "entry_price": null,
+    "sl_price": null,
+    "target_price": null,
     "prev_direction": 1,
     "outcomes": [
       [
@@ -8787,8 +8815,16 @@
       [
         "SL",
         1796874300000
+      ],
+      [
+        "TARGET",
+        1796888700000
+      ],
+      [
+        "TARGET",
+        1796893200000
       ]
     ],
-    "last_processed_time": 1796887800000
+    "last_processed_time": 1796895000000
   }
 }

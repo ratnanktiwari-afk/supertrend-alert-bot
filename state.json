@@ -9,9 +9,9 @@
     "in_trade": true,
     "in_trailing_mode": true,
     "trade_type": "SELL",
-    "entry_price": 48241.74,
-    "sl_price": 48210.84,
-    "target_price": 47923.469999999994,
+    "entry_price": 47537.97,
+    "sl_price": 47561.38,
+    "target_price": 47167.340000000004,
     "prev_direction": 1,
     "outcomes": [
       [
@@ -7313,9 +7313,53 @@
       [
         "TARGET",
         1797156000000
+      ],
+      [
+        "TARGET",
+        1797159600000
+      ],
+      [
+        "SL",
+        1797162300000
+      ],
+      [
+        "TARGET",
+        1797179400000
+      ],
+      [
+        "TARGET",
+        1797181200000
+      ],
+      [
+        "TARGET",
+        1797192000000
+      ],
+      [
+        "TARGET",
+        1797192900000
+      ],
+      [
+        "TARGET",
+        1797202800000
+      ],
+      [
+        "TARGET",
+        1797203700000
+      ],
+      [
+        "TARGET",
+        1797206400000
+      ],
+      [
+        "TARGET",
+        1797207300000
+      ],
+      [
+        "TARGET",
+        1797212700000
       ]
     ],
-    "last_processed_time": 1797156000000
+    "last_processed_time": 1797212700000
   },
   "^NSEI": {
     "symbol": "^NSEI",

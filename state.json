@@ -6,13 +6,13 @@
     "pending_sl": null,
     "breakout_done": false,
     "pending_entry_next_bar": false,
-    "in_trade": false,
-    "in_trailing_mode": false,
-    "trade_type": null,
-    "entry_price": null,
-    "sl_price": null,
-    "target_price": null,
-    "prev_direction": -1,
+    "in_trade": true,
+    "in_trailing_mode": true,
+    "trade_type": "SELL",
+    "entry_price": 44730.2,
+    "sl_price": 44730.2,
+    "target_price": 44498.48999999999,
+    "prev_direction": 1,
     "outcomes": [
       [
         "SL",
@@ -7405,9 +7405,41 @@
       [
         "TARGET",
         1797333300000
+      ],
+      [
+        "TARGET",
+        1797347700000
+      ],
+      [
+        "TARGET",
+        1797349500000
+      ],
+      [
+        "SL",
+        1797361200000
+      ],
+      [
+        "TARGET",
+        1797369300000
+      ],
+      [
+        "TARGET",
+        1797370200000
+      ],
+      [
+        "TARGET",
+        1797393600000
+      ],
+      [
+        "TARGET",
+        1797395400000
+      ],
+      [
+        "TARGET",
+        1797401700000
       ]
     ],
-    "last_processed_time": 1797339600000
+    "last_processed_time": 1797401700000
   },
   "^NSEI": {
     "symbol": "^NSEI",
@@ -7416,13 +7448,13 @@
     "pending_sl": null,
     "breakout_done": false,
     "pending_entry_next_bar": false,
-    "in_trade": true,
-    "in_trailing_mode": true,
-    "trade_type": "SELL",
-    "entry_price": 25944.150390625,
-    "sl_price": 25937.150390625,
-    "target_price": 25915.0,
-    "prev_direction": 1,
+    "in_trade": false,
+    "in_trailing_mode": false,
+    "trade_type": null,
+    "entry_price": null,
+    "sl_price": null,
+    "target_price": null,
+    "prev_direction": -1,
     "outcomes": [
       [
         "SL",
@@ -9063,8 +9095,16 @@
       [
         "TARGET",
         1797326100000
+      ],
+      [
+        "TARGET",
+        1797327900000
+      ],
+      [
+        "SL",
+        1797401700000
       ]
     ],
-    "last_processed_time": 1797327000000
+    "last_processed_time": 1797401700000
   }
 }

@@ -1,18 +1,18 @@
 {
   "B-BTC_USDT": {
     "symbol": "B-BTC_USDT",
-    "pending_type": null,
-    "pending_breakout_level": null,
-    "pending_sl": null,
+    "pending_type": "SELL",
+    "pending_breakout_level": 49934.62,
+    "pending_sl": 50317.25,
     "breakout_done": false,
     "pending_entry_next_bar": false,
-    "in_trade": true,
+    "in_trade": false,
     "in_trailing_mode": false,
-    "trade_type": "BUY",
-    "entry_price": 49907.13,
-    "sl_price": 49579.06,
-    "target_price": 50235.2,
-    "prev_direction": -1,
+    "trade_type": null,
+    "entry_price": null,
+    "sl_price": null,
+    "target_price": null,
+    "prev_direction": 1,
     "outcomes": [
       [
         "SL",
@@ -7913,9 +7913,17 @@
       [
         "TARGET",
         1798380000000
+      ],
+      [
+        "TARGET",
+        1798393500000
+      ],
+      [
+        "TARGET",
+        1798396200000
       ]
     ],
-    "last_processed_time": 1798387200000
+    "last_processed_time": 1798403400000
   },
   "^NSEI": {
     "symbol": "^NSEI",

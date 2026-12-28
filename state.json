@@ -1,9 +1,9 @@
 {
   "B-BTC_USDT": {
     "symbol": "B-BTC_USDT",
-    "pending_type": "BUY",
-    "pending_breakout_level": 49332.54,
-    "pending_sl": 49102.49,
+    "pending_type": null,
+    "pending_breakout_level": null,
+    "pending_sl": null,
     "breakout_done": false,
     "pending_entry_next_bar": false,
     "in_trade": false,
@@ -12,7 +12,7 @@
     "entry_price": null,
     "sl_price": null,
     "target_price": null,
-    "prev_direction": -1,
+    "prev_direction": 1,
     "outcomes": [
       [
         "SL",
@@ -7921,9 +7921,17 @@
       [
         "TARGET",
         1798396200000
+      ],
+      [
+        "TARGET",
+        1798423200000
+      ],
+      [
+        "TARGET",
+        1798427700000
       ]
     ],
-    "last_processed_time": 1798416000000
+    "last_processed_time": 1798440300000
   },
   "^NSEI": {
     "symbol": "^NSEI",
@@ -7932,12 +7940,12 @@
     "pending_sl": null,
     "breakout_done": false,
     "pending_entry_next_bar": false,
-    "in_trade": false,
+    "in_trade": true,
     "in_trailing_mode": false,
-    "trade_type": null,
-    "entry_price": null,
-    "sl_price": null,
-    "target_price": null,
+    "trade_type": "SELL",
+    "entry_price": 25269.0,
+    "sl_price": 25344.349609375,
+    "target_price": 25193.650390625,
     "prev_direction": 1,
     "outcomes": [
       [
@@ -9653,6 +9661,6 @@
         1798101900000
       ]
     ],
-    "last_processed_time": 1798104600000
+    "last_processed_time": 1798440300000
   }
 }

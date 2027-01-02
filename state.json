@@ -7,12 +7,12 @@
     "breakout_done": false,
     "pending_entry_next_bar": false,
     "in_trade": true,
-    "in_trailing_mode": true,
-    "trade_type": "SELL",
-    "entry_price": 48862.52,
-    "sl_price": 48119.55,
-    "target_price": 48653.59,
-    "prev_direction": 1,
+    "in_trailing_mode": false,
+    "trade_type": "BUY",
+    "entry_price": 47135.75,
+    "sl_price": 46827.94,
+    "target_price": 47443.56,
+    "prev_direction": -1,
     "outcomes": [
       [
         "SL",
@@ -8145,9 +8145,13 @@
       [
         "TARGET",
         1798837200000
+      ],
+      [
+        "TARGET",
+        1798841700000
       ]
     ],
-    "last_processed_time": 1798839000000
+    "last_processed_time": 1798854300000
   },
   "^NSEI": {
     "symbol": "^NSEI",
